@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Генератор чисел</string>
+    <string name="random_number_label">Случайное число:</string>
+    <string name="not_connected">Не подключено</string>
+    <string name="btn_connect">Подключиться</string>
+    <string name="btn_disconnect">Отключиться</string>
+    <string name="service_connected">Сервис подключён</string>
+    <string name="service_disconnected">Сервис отключён</string>
+</resources>
